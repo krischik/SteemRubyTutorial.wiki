@@ -9,4 +9,4 @@
 9. [Print Posting Votes improved](Documents/Part-09.md)
 10. [Print Account Delegation of Vesting](Documents/Part-10.md)
 11. [Using Mechanize to improve performance](Documents/Part-11.md)
-12. [Print SteemEngine Contracts](Documents/Part-12.md
+12. [Print SteemEngine Contracts](Documents/Part-12.md)

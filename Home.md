@@ -4,6 +4,8 @@ A tutorial for the steem-ruby and radiator aplication programming interfaces.
 
 ## Chapter
 
+1. [Test](Part-00.md)
+
 1. [Print Account Informations](Part-01.md)
 2. [Print Account Balances](Part-02.md)
 3. [Print-Global-Properties](Part-03.md)

@@ -5,6 +5,7 @@ A tutorial for the steem-ruby and radiator aplication programming interfaces.
 ## Chapter
 
 1. [Print Account Informations](Print Account Informations)
+1. [Print Account Informations](Print Account Informations)
 
 1. [Print Account Informations](Part-01.md)
 2. [Print Account Balances](Part-02.md)

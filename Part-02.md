@@ -1,7 +1,3 @@
-# Using Steem-API with Ruby Part 2 — Print Account Balances
-
-utopian-io tutorials ruby steem-api programming
-
 ![Steemit_Ruby.jpg](https://steemitimages.com/500x270/http://ipfs.busy.org/ipfs/Qmb2hiQCAWohe59NoRHxZXE4X5ok29ZRmNETGHE8qZdwQR)
 
 ## Repository
@@ -397,14 +393,3 @@ The output of the command (for the steem account) look identical to the previous
 
 * [Using Steem-API with Ruby Part 3](https://steemit.com/@krischik/using-steem-api-with-ruby-part-3)
 
-## Proof of Work
-
-* [SteemRubyTutorial on GitHub](https://github.com/krischik/SteemRubyTutorial)
-
-![image.png](https://ipfs.busy.org/ipfs/Qmb3WV6M4fDUxnnrLjkNXqAV7rd6rh2haRdriYQsbZT1Pr)
-
-<center> ![comment](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/Comments.png) ![votes](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Votes.png) ![posts](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Posts.png) ![level](http://steemitimages.com/100x80/http://steemitboard.com/@krischik/Level.png) ![payout](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Payout.png) ![commented](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Commented.png) ![voted](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/voted.png) </center>
-
-<!-- vim: set wrap tabstop=8 shiftwidth=3 softtabstop=3 expandtab : -->
-<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker nospell : -->
-<!-- vim: set spell spelllang=en_gb fileencoding=utf-8 : -->

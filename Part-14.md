@@ -1,4 +1,4 @@
-# Using Steem-API with Ruby Part 14 — Query specific rows from a Steem Engine Table
+![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)
 
 ## Repositories
 
@@ -18,7 +18,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 ### Steem Engine
 
-<center>![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmX4qGaoCAVRSjMC5ZyCwgcQKXqbKM3KqwuBUMH1qLxXFz/steem-engine_logo-horizontal-dark.png)</center>
+![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmX4qGaoCAVRSjMC5ZyCwgcQKXqbKM3KqwuBUMH1qLxXFz/steem-engine_logo-horizontal-dark.png)
 
 * Project Name: Steem Engine
 * Home Page: [https://steem-engine.com](https://steem-engine.com)
@@ -30,7 +30,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 This tutorial shows how to interact with the Steem blockchain, Steem database and Steem Engine using Ruby. When accessing Steem Engine using Ruby their only one APIs available to chose: **radiator**.
 
-<center>![img_train-dark.png](https://cdn.steemitimages.com/DQmQjPngbfPaKwQ9VEjZcGQPWkFsSXPbvssuPGzuasmDjzA/img_train-dark.png)</center>
+![img_train-dark.png](https://cdn.steemitimages.com/DQmQjPngbfPaKwQ9VEjZcGQPWkFsSXPbvssuPGzuasmDjzA/img_train-dark.png)
 
 In this particular chapter you learn how to read a create a query and return all row from the Steem Engine database tables which matches this query.
 
@@ -158,17 +158,17 @@ The [Steem-Print-SSC-Table-All.rb](https://github.com/krischik/SteemRubyTutorial
 
 The »params« table only contains a single row with the current price in STEEM for creating a new token which is currently 100 STEEM.
 
-<center>![Screenshot at Jun 11 16-06-21.png](https://cdn.steemitimages.com/DQmV8ww1K9RZ4ZhjudRoNFzGXNNgu9s3i9LEUai1Uj5n2sa/Screenshot%20at%20Jun%2011%2016-06-21.png)</center>
+![Screenshot at Jun 11 16-06-21.png](https://cdn.steemitimages.com/DQmV8ww1K9RZ4ZhjudRoNFzGXNNgu9s3i9LEUai1Uj5n2sa/Screenshot%20at%20Jun%2011%2016-06-21.png)
 
 ### The »tokens« table
 
 The »tokens« table contains the parameters of Steem Engine Token like the token distributed and maximum amount of token which can be distributed.
 
-<center>![Screenshot at Jun 12 09-49-02.png](https://cdn.steemitimages.com/DQmPJJ95Kb45wgJ7g83tD9NwfQJW4Aa9F9eULn51Fn6gsTi/Screenshot%20at%20Jun%2012%2009-49-02.png)</center>
+![Screenshot at Jun 12 09-49-02.png](https://cdn.steemitimages.com/DQmPJJ95Kb45wgJ7g83tD9NwfQJW4Aa9F9eULn51Fn6gsTi/Screenshot%20at%20Jun%2012%2009-49-02.png)
 
 I have chosen the BEER token from @beerlover as it's the only token I hold.
 
-<center>![beertoken%20by%20beerlover.png](https://steemitimages.com/0x0/https://cdn.steemitimages.com/DQmY5cLULnVCSrQ5f8x6FaK5RL4CsGqtuCbGG1WZrW2fY9J/beertoken%20by%20beerlover.png)</center>
+![beertoken%20by%20beerlover.png](https://steemitimages.com/0x0/https://cdn.steemitimages.com/DQmY5cLULnVCSrQ5f8x6FaK5RL4CsGqtuCbGG1WZrW2fY9J/beertoken%20by%20beerlover.png)
 
 ### The »balances« table
 
@@ -178,21 +178,21 @@ The »balances« table holds the current token in the users wallets. The balance
 
 To get all balances of an account you you query by column name `account`.
 
-<center>![Screenshot at Jun 12 10-12-35.png](https://cdn.steemitimages.com/DQmf7z578zzzUxxSmUQcn1AibsAhSJEt71Q3Mswefp2uJ2q/Screenshot%20at%20Jun%2012%2010-12-35.png)</center>
+![Screenshot at Jun 12 10-12-35.png](https://cdn.steemitimages.com/DQmf7z578zzzUxxSmUQcn1AibsAhSJEt71Q3Mswefp2uJ2q/Screenshot%20at%20Jun%2012%2010-12-35.png)
 
 #### query balances by token
 
 To get all balances of an account you query by column name `symbol`. For the sample query is further restricted by current balance of 10 token.
 
-<center>![Screenshot at Jun 12 10-09-20.png](https://cdn.steemitimages.com/DQmeevsJAxhStZmYQQupuedvK7NPkVS85toEE2e2i8K92pA/Screenshot%20at%20Jun%2012%2010-09-20.png)</center>
+![Screenshot at Jun 12 10-09-20.png](https://cdn.steemitimages.com/DQmeevsJAxhStZmYQQupuedvK7NPkVS85toEE2e2i8K92pA/Screenshot%20at%20Jun%2012%2010-09-20.png)
 
 ### The »metrics« table
 
 The »metrics« table holds the current value in STEEM of the token on the [Steem Engine Market](https://steem-engine.com/?p=market&t=BEER).
 
-<center>![Screenshot at Jun 12 10-14-37.png](https://cdn.steemitimages.com/DQmXPQhdpA92fu9fHcWh1qMTNgoKYSo2YdTQnxBGS5zxxWr/Screenshot%20at%20Jun%2012%2010-14-37.png)</center> 
+![Screenshot at Jun 12 10-14-37.png](https://cdn.steemitimages.com/DQmXPQhdpA92fu9fHcWh1qMTNgoKYSo2YdTQnxBGS5zxxWr/Screenshot%20at%20Jun%2012%2010-14-37.png) 
 
-<center>![Steem Engine Market.png](https://cdn.steemitimages.com/DQmXLWT21hjP2zxx2k2fVzYDr26Sz22wPTTk1tQHGHu2ybc/image.png)</center>
+![Steem Engine Market.png](https://cdn.steemitimages.com/DQmXLWT21hjP2zxx2k2fVzYDr26Sz22wPTTk1tQHGHu2ybc/image.png)
 
 A future tutorial will show how to combine all these information to further improve [Steem-Print-Balances.rb](https://github.com/krischik/SteemRubyTutorial/blob/master/Scripts/Steem-Print-Balances.rb) so that Steem Engine token held are be printed as well.
 

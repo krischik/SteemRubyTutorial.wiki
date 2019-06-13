@@ -1,6 +1,4 @@
-# Using Steem-API with Ruby Part 8 — Print Account Balances with vote power
-
-<center>![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)</center>
+![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
 
@@ -74,13 +72,13 @@ Estimating the vote value is a rather complex process involving all of the follo
 
 To improve precision of any calculation the Steem database only stores integer numbers. In case of the SDB median price is stored as quotient or fraction which we just divide them as floating point number are good enough for an estimate.
 
-<center>![sbd\_median\_price = \frac{base}{quote}](https://cdn.steemitimages.com/DQmcYAvStASmtaR7htYzCCcgTpQtxu4TYbxTgarNf1aq4q1/SBD_Median_Price.png)</center>
+![sbd\_median\_price = \frac{base}{quote}](https://cdn.steemitimages.com/DQmcYAvStASmtaR7htYzCCcgTpQtxu4TYbxTgarNf1aq4q1/SBD_Median_Price.png)
 
 ### Step 2 Calculate the users voting power
 
 The database only stores the users voting power at the time of last vote. This makes it necessary to add the voting power regained since the last vote. This is done with following formula:
 
-<center>![current\_voting\_power = voting\_power + \frac{seconds\_ago}{five\_days}](https://cdn.steemitimages.com/DQmZafbe18NBJwKruZN4EJKiuAeFpHC6e1CCoVHHhpmWqwJ/Current_Voting_Power.png)</center>
+![current\_voting\_power = voting\_power + \frac{seconds\_ago}{five\_days}](https://cdn.steemitimages.com/DQmZafbe18NBJwKruZN4EJKiuAeFpHC6e1CCoVHHhpmWqwJ/Current_Voting_Power.png)
 
 Note that the vote power is bounded between 0% (0.0) and 100% (1.0).
 
@@ -88,19 +86,19 @@ Note that the vote power is bounded between 0% (0.0) and 100% (1.0).
 
 The users VESTS is calculated by adding and subtracting the in and  delegates from the accounts VESTS and your multiply the result with 10⁶ (aka one million).
 
-<center>![total\_vests = vesting\_shares + received\_vesting\_shares - delegated\_vesting\_shares](https://cdn.steemitimages.com/DQmV9sG6wNDSmrkbqedve1jj2vfurPm8GQrxPUopRNtLbM4/Final_Vest.png)</center>
+![total\_vests = vesting\_shares + received\_vesting\_shares - delegated\_vesting\_shares](https://cdn.steemitimages.com/DQmV9sG6wNDSmrkbqedve1jj2vfurPm8GQrxPUopRNtLbM4/Final_Vest.png)
 
 ### Step 4 Calculate Reward Share
 
 The share of the rewards pool is then calculated by multiplying the power and the VESTS.
 
-<center>![rshares = power \times final\_vest](https://cdn.steemitimages.com/DQmfMbTbeBw3tQQBTxHWdw2EWVMMwU4GVpGrYMX46wWCbmf/RShares.png)</center>
+![rshares = power \times final\_vest](https://cdn.steemitimages.com/DQmfMbTbeBw3tQQBTxHWdw2EWVMMwU4GVpGrYMX46wWCbmf/RShares.png)
 
 ### Step 5 Calculate the actual estimate
 
 The estimate is calculated from the data of the most recent distribution. For this the reward share is divided by the amount of claims done last time and multiplied by the available reward pool. The result is the reward in Steem which is then then converted to SBD by multiplying it with the SBD median price.
 
-<center>![estimate = \frac{rshares}{recent\_claims \times reward\_balance \times sbd\_median\_price}](https://cdn.steemitimages.com/DQmQjroDqHAcPmS2zMUPphmMCKwz3FZFD9qB428iyhFKo8e/Estimate.png)</center>
+![estimate = \frac{rshares}{recent\_claims \times reward\_balance \times sbd\_median\_price}](https://cdn.steemitimages.com/DQmQjroDqHAcPmS2zMUPphmMCKwz3FZFD9qB428iyhFKo8e/Estimate.png)
 
 Those who opt for a 100% power up might prefer a printout in Steem. For this leave out the multiplication with the sbd median price. But remember that the dust value is calculated in SBD and only postings with a payout of least 0.020 SBD will actually be payed out.
 
@@ -206,7 +204,7 @@ Print the current and maximum vote value. Colourise the current vote value depen
 
 The output of the command (for the steem account) looks like this
 
-<center>![Screenshot at Mar 06 15-52-11.png](https://cdn.steemitimages.com/DQmNtYn28Rs97DUP8JWLbHXW8mYcKmoJha2vNRYhH5PzjFH/Screenshot%20at%20Mar%2006%2015-52-11.png)</center>
+![Screenshot at Mar 06 15-52-11.png](https://cdn.steemitimages.com/DQmNtYn28Rs97DUP8JWLbHXW8mYcKmoJha2vNRYhH5PzjFH/Screenshot%20at%20Mar%2006%2015-52-11.png)
 
 The current vote value is printed in red as a vote power is not at it's maximum. However the difference between the current vote value und the maximum vote value is smaller then 0.0005 SDB so the difference isn't shown.
 
@@ -223,4 +221,3 @@ The current vote value is printed in red as a vote power is not at it's maximum.
 ## Next tutorial
 
 * [Using Steem-API with Ruby Part 7](https://steemit.com/@krischik/using-steem-api-with-ruby-part-9)
-

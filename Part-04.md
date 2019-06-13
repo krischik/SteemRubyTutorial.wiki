@@ -1,5 +1,3 @@
-# Using Steem-API with Ruby Part 4 — Convert VESTS ⇔ Steem
-
 ![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
@@ -252,24 +250,3 @@ As you see buying Steem Power for 500, 5000 … Steem will get you slightly more
 ## Next tutorial
 
 * [Using Steem-API with Ruby Part 5](https://steemit.com/@krischik/using-steem-api-with-ruby-part-5)
-
-## Proof of Work
-
-* [SteemRubyTutorial Issue #5](https://github.com/krischik/SteemRubyTutorial/issues/5)
-
-## Image Source
-
-* Ruby symbol: [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruby_logo.svg), CC BY-SA 2.5.
-* Steemit logo [Wikimedia](https://commons.wikimedia.org/wiki/File:Steemit_New_Logo.png), CC BY-SA 4.0.
-* Steem Power logos: [SteemitBoard](http://steemitboard.com), @captaink
-* Screenshots: @krischik, CC BY-NC-SA 4.0
-
-## Beneficiary
-
-![image.png](https://files.steempeak.com/file/steempeak/krischik/OJZDys0B-image.png)
-
-<center> ![comment](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/Comments.png) ![votes](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Votes.png) ![posts](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Posts.png) ![level](http://steemitimages.com/100x80/http://steemitboard.com/@krischik/Level.png) ![payout](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Payout.png) ![commented](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Commented.png) ![voted](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/voted.png) </center>
-
-<!-- vim: set wrap tabstop=8 shiftwidth=3 softtabstop=3 expandtab : -->
-<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker nospell : -->
-<!-- vim: set spell spelllang=en_gb fileencoding=utf-8 : -->:

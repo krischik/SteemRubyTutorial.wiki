@@ -1,6 +1,4 @@
-# Using Steem-API with Ruby Part 10 — Print Account Delegation of Vesting
-
-<center>![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)</center>
+![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
 
@@ -394,7 +392,7 @@ end
 
 The output of the command (for my and the steampeak account) looks like this:
 
-<center>![Screenshot at May 23 14-26-21.png](https://cdn.steemitimages.com/DQmZt8Ui1ELYDyN57Mb1RQPDhQ7WGjyGjiv5afT1yMfmPcp/Screenshot%20at%20May%2023%2014-26-21.png)</center>
+![Screenshot at May 23 14-26-21.png](https://cdn.steemitimages.com/DQmZt8Ui1ELYDyN57Mb1RQPDhQ7WGjyGjiv5afT1yMfmPcp/Screenshot%20at%20May%2023%2014-26-21.png)
 
 ## Implementation using steem-ruby
 
@@ -576,7 +574,7 @@ end
 
 The output of the command (for my and the steampeak account) looks like this:
 
-<center>![Screenshot at May 24 14-03-04.png](https://cdn.steemitimages.com/DQmTjnxgXJZaNLYFnt2MAQ3AC6xogPdvKsywB1vLq2J5bFt/Screenshot%20at%20May%2024%2014-03-04.png)</center>
+![Screenshot at May 24 14-03-04.png](https://cdn.steemitimages.com/DQmTjnxgXJZaNLYFnt2MAQ3AC6xogPdvKsywB1vLq2J5bFt/Screenshot%20at%20May%2024%2014-03-04.png)
 
 # Curriculum
 
@@ -591,4 +589,3 @@ The output of the command (for my and the steampeak account) looks like this:
 ## Next tutorial
 
 * [Using Steem-API with Ruby Part 11](https://steemit.com/@krischik/using-steem-api-with-ruby-part-11)
-

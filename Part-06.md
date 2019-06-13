@@ -1,8 +1,4 @@
-# Using Steem-API with Ruby Part 6 — Print Account Balances improved
-
-utopian-io tutorials ruby steem-api programming
-
-<center>![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)</center>
+![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
 ### SteemRubyTutorial
@@ -72,11 +68,11 @@ For reader with programming experience this tutorial is **basic level**.
 
 In [Part 2](https://steemit.com/@krischik/using-steem-api-with-ruby-part-2) of the tutorial the account balances where printed out the following way:
 
-<center>![Screenshot at Jan 27 17-44-59.png](https://ipfs.busy.org/ipfs/Qma1erQisKUvvKqAPLKFJTuNYGjjRkckzZK1DVgXbQD3AU)</center>
+![Screenshot at Jan 27 17-44-59.png](https://ipfs.busy.org/ipfs/Qma1erQisKUvvKqAPLKFJTuNYGjjRkckzZK1DVgXbQD3AU)
 
 However the values where not the way they are usually displayed on the website:
 
-<center>![Screenshot at Feb 04 142910.png](https://files.steempeak.com/file/steempeak/krischik/wacyfyC6-Screenshot20at20Feb20042014-29-10.png)</center>
+![Screenshot at Feb 04 142910.png](https://files.steempeak.com/file/steempeak/krischik/wacyfyC6-Screenshot20at20Feb20042014-29-10.png)
 
 The steem power is printed in VESTS which are incredibly large number and the estimated account was missing from the output.
 
@@ -230,7 +226,7 @@ Converting the amount to a desired asset type. If the amount is already in the n
 
 Create a colorised string showing the amount in SDB, STEEM and VESTS. The value of the actual asset type is colorised in blue while the converted values are colorised in grey (aka dark white). Here an example:
 
-<center>![to_ansi_s.png](https://files.steempeak.com/file/steempeak/krischik/L8s0kvyr-to_ansi_s.png)</center>
+![to_ansi_s.png](https://files.steempeak.com/file/steempeak/krischik/L8s0kvyr-to_ansi_s.png)
 
 The magic all happens in the `%` operator which calls `sprintf` to create the formatted string.
 
@@ -328,7 +324,7 @@ Since the implementations for steem-api and radiator are almost identical The re
 
 The output of the command (for the steem account) looks like this:
 
-<center>![Screenshot at Feb 13 145331.png](https://files.steempeak.com/file/steempeak/krischik/bj5gfctG-Screenshot20at20Feb20132014-53-31.png)</center>
+![Screenshot at Feb 13 145331.png](https://files.steempeak.com/file/steempeak/krischik/bj5gfctG-Screenshot20at20Feb20132014-53-31.png)
 
 ## Implementation using radiator
 
@@ -466,7 +462,7 @@ end
 
 The output of the command (for the steem account) looks identical to the previous output:
 
-<center>![Screenshot at Feb 13 145420.png](https://files.steempeak.com/file/steempeak/krischik/3dURm96L-Screenshot20at20Feb20132014-54-20.png)</center>
+![Screenshot at Feb 13 145420.png](https://files.steempeak.com/file/steempeak/krischik/3dURm96L-Screenshot20at20Feb20132014-54-20.png)
 
 # Curriculum
 ## First tutorial
@@ -481,23 +477,3 @@ The output of the command (for the steem account) looks identical to the previou
 
 * [Using Steem-API with Ruby Part 7](https://steemit.com/@krischik/using-steem-api-with-ruby-part-7)
 
-## Proof of Work
-
-* GitHub: [SteemRubyTutorial Issue #7](https://github.com/krischik/SteemRubyTutorial/issues/7)
-
-## Image Source
-
-* Ruby symbol: [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruby_logo.svg), CC BY-SA 2.5.
-* Steemit logo [Wikimedia](https://commons.wikimedia.org/wiki/File:Steemit_New_Logo.png), CC BY-SA 4.0.
-* Steem Power logos: [SteemitBoard](http://steemitboard.com), @captaink
-* Screenshots: @krischik, CC BY-NC-SA 4.0
-
-## Beneficiary
-
-![Beneficiary.png](https://cdn.steemitimages.com/DQmYnQfCi8Z12jkaNqADKc37gZ89RKdvdLzp7uXRjbo1AHy/image.png)
-
-<center>![comment](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/Comments.png) ![votes](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Votes.png) ![posts](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Posts.png) ![level](http://steemitimages.com/100x80/http://steemitboard.com/@krischik/Level.png) ![payout](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Payout.png) ![commented](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Commented.png) ![voted](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/voted.png)</center>
-
-<!-- vim: set wrap tabstop=8 shiftwidth=3 softtabstop=3 expandtab : -->
-<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker nospell : -->
-<!-- vim: set spell spelllang=en_gb fileencoding=utf-8 : -->

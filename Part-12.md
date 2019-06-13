@@ -1,4 +1,4 @@
-# Using Steem-API with Ruby Part 12 — Print Steem Engine Contracts
+![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)
 
 ## Repositories
 
@@ -18,7 +18,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 ### Steem Engine
 
-<center>![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmcuU8q2NnZjUcj74ChEQDsUBdE4LNc8t9LpucE25TP7Sf/steem-engine_logo-horizontal-dark.png)</center>
+![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmcuU8q2NnZjUcj74ChEQDsUBdE4LNc8t9LpucE25TP7Sf/steem-engine_logo-horizontal-dark.png)
 
 * Project Name: Steem Engine
 * Home Page: [https://steem-engine.com](https://steem-engine.com)
@@ -32,7 +32,7 @@ This tutorial shows how to interact with the Steem blockchain, Steem database an
 
 In this particular chapter you learn how to read smart contracts from the Steem Engine side chain.
 
-<center>![img_train.png](https://cdn.steemitimages.com/DQmSpZxwXGzzVWmAmWHuq4i5Q1vcG7vAPSM8dhqJzq2UmXs/img_train.png)</center>
+![img_train.png](https://cdn.steemitimages.com/DQmSpZxwXGzzVWmAmWHuq4i5Q1vcG7vAPSM8dhqJzq2UmXs/img_train.png)
 
 ## Requirements
 
@@ -53,7 +53,7 @@ For reader with programming experience this tutorial is **basic level**.
 
 Steem Engine allows users to add  token and contacts to the steem block chain. Currently only three predefined contracts are know: _"tokens"_, _"market"_, and "steempegged". Additional contracts can be added but you have to get into contact with the Steem Engine team.
 
-<center>![img_steem-engine_overview.png](https://cdn.steemitimages.com/DQmQTATEmyZFm8cRspRNYin2CcdYvMRbg2rUe5Cs8ZAGh8s/img_steem-engine_overview.png)</center>
+![img_steem-engine_overview.png](https://cdn.steemitimages.com/DQmQTATEmyZFm8cRspRNYin2CcdYvMRbg2rUe5Cs8ZAGh8s/img_steem-engine_overview.png)
 
 There are two main components to each contract:
 
@@ -122,11 +122,11 @@ end
 
 The output of the command mostly consists of the actual contract written in JavaScript:
 
-<center>![Screenshot at Jun 05 11-21-40.png](https://cdn.steemitimages.com/DQmTUtfxwCmXcgGJkFcexHMrAc19aW55AHQeTFpvhPRBC2E/Screenshot%20at%20Jun%2005%2011-21-40.png)</center>
+![Screenshot at Jun 05 11-21-40.png](https://cdn.steemitimages.com/DQmTUtfxwCmXcgGJkFcexHMrAc19aW55AHQeTFpvhPRBC2E/Screenshot%20at%20Jun%2005%2011-21-40.png)
 
 The 2nd important attribute is the  table attribute the end of the output which contains the list of tables from the contract which we will need in the next part of the tutorial.
 
-<center>![Screenshot at Jun 05 11-22-39.png](https://cdn.steemitimages.com/DQmRW2SvQxBk78r3z2FeDTq2VS29DApmJB3BCWVVBY7Mtk3/Screenshot%20at%20Jun%2005%2011-22-39.png)</center>
+![Screenshot at Jun 05 11-22-39.png](https://cdn.steemitimages.com/DQmRW2SvQxBk78r3z2FeDTq2VS29DApmJB3BCWVVBY7Mtk3/Screenshot%20at%20Jun%2005%2011-22-39.png)
 
 # Curriculum
 

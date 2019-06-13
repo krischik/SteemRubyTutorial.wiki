@@ -1,8 +1,4 @@
-# Using Steem-API with Ruby Part 5 — Print Current Median History Price
-
-utopian-io tutorials ruby steem-api programming
-
-<center>![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)</center>
+![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
 ### SteemRubyTutorial
@@ -62,7 +58,7 @@ Provided you have some programming experience this tutorial is **basic level**.
 
 In the last part of the tutorial we took a look at the account wallet where we noted that steem power is shown on STEEM and not VESTS. If you look at the screen shot again you will notice that in the last row the estimated account value is quoted in '$':
 
-<center>![Screenshot at Feb 04 142910.png](https://files.steempeak.com/file/steempeak/krischik/wacyfyC6-Screenshot20at20Feb20042014-29-10.png)</center>
+![Screenshot at Feb 04 142910.png](https://files.steempeak.com/file/steempeak/krischik/wacyfyC6-Screenshot20at20Feb20042014-29-10.png)
 
 It is important to know that this is not the account value in US$. Instead it's the account value in Steem Backed Dollars (SBD). One SBD is supposed to be about one US$ but this can vary. Which leads to the question: What is the exchange rate between SBD and STEEM?
 
@@ -72,11 +68,11 @@ What is documented is `get_current_median_history_price`. This value is a rollin
 
 The `get_current_median_history_price` can be read using call to the `Condenser_Api` API. As you can see it returns not one but two values called `base` and `quote` and they are both ridiculously large:
 
-<center>![Screenshot at Feb 12 081252.png](https://files.steempeak.com/file/steempeak/krischik/wCoppn7g-Screenshot20at20Feb20122008-12-52.png)</center>
+![Screenshot at Feb 12 081252.png](https://files.steempeak.com/file/steempeak/krischik/wCoppn7g-Screenshot20at20Feb20122008-12-52.png)
 
 How they are used isn't documented but it's possible to deduct the usage from the types: `base` is in SDB and `quote` in STEEM so a division is the way to go:
 
-<center>![sbd=steem\frac{base}{quote}](https://files.steempeak.com/file/steempeak/krischik/UOoLKias-Steem_to_SBD.png)</center>
+![sbd=steem\frac{base}{quote}](https://files.steempeak.com/file/steempeak/krischik/UOoLKias-Steem_to_SBD.png)
 
 ## Implementation using steem-ruby
 
@@ -136,7 +132,7 @@ puts ("1.000 SBD   = %1$15.3f STEEM") % (1.0 / Conversion_Rate_Steem)
 
 The output of the command (for the steem account) looks like this:
 
-<center>![Screenshot at Feb 12 143024.png](https://files.steempeak.com/file/steempeak/krischik/j1lLcMQK-Screenshot20at20Feb20122014-30-24.png)</center>
+![Screenshot at Feb 12 143024.png](https://files.steempeak.com/file/steempeak/krischik/j1lLcMQK-Screenshot20at20Feb20122014-30-24.png)
 
 ## Implementation using radiator
 
@@ -196,7 +192,7 @@ puts ("1.000 SBD   = %1$15.3f STEEM") % (1.0 / Conversion_Rate_Steem)
 
 The output of the command (for the steem account) looks identical to the previous output:
 
-<center>![Screenshot at Feb 12 143118.png](https://files.steempeak.com/file/steempeak/krischik/4lqTXfUp-Screenshot20at20Feb20122014-31-18.png)</center>
+![Screenshot at Feb 12 143118.png](https://files.steempeak.com/file/steempeak/krischik/4lqTXfUp-Screenshot20at20Feb20122014-31-18.png)
 
 # Curriculum
 
@@ -211,23 +207,3 @@ The output of the command (for the steem account) looks identical to the previou
 ## Next tutorial
 
 * [Using Steem-API with Ruby Part 6](https://steemit.com/@krischik/using-steem-api-with-ruby-part-6)
-
-## Proof of Work
-
-* [SteemRubyTutorial Issue #6](https://github.com/krischik/SteemRubyTutorial/issues/6)
-
-## Image Source
-
-* Ruby symbol: [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruby_logo.svg), CC BY-SA 2.5.
-* Steemit logo [Wikimedia](https://commons.wikimedia.org/wiki/File:Steemit_New_Logo.png), CC BY-SA 4.0.
-* Screenshots: @krischik, CC BY-NC-SA 4.0
-
-## Beneficiary
-
-![image.png](https://files.steempeak.com/file/steempeak/krischik/n389ribv-image.png)
-
-<center>![comment](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/Comments.png) ![votes](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Votes.png) ![posts](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Posts.png) ![level](http://steemitimages.com/100x80/http://steemitboard.com/@krischik/Level.png) ![payout](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Payout.png) ![commented](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Commented.png) ![voted](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/voted.png)</center>
-
-<!-- vim: set wrap tabstop=8 shiftwidth=3 softtabstop=3 expandtab : -->
-<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker nospell : -->
-<!-- vim: set spell spelllang=en_gb fileencoding=utf-8 : -->::

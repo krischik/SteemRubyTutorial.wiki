@@ -1,6 +1,4 @@
-# Using Steem-API with Ruby Part 11 — Using Mechanize to improve performance
-
-<center>![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)</center>
+![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
 
@@ -83,7 +81,7 @@ require_relative 'Steem/Amount'
 
 However in praxis there is one more Problem: [steem-mechanize](https://github.com/steemit/steem-mechanize) is to fast for https://api.steemit.com and you will be get an “Error 403” / “HTTP Forbidden” if you try.
 
-<center>![Screenshot at May 29 12-52-01.png](https://cdn.steemitimages.com/DQmbEgp3TV1i6LomjAmNmXwmxBrU3S8mXeLmj38Ubxoat24/Screenshot%20at%20May%2029%2012-52-01.png)</center>
+![Screenshot at May 29 12-52-01.png](https://cdn.steemitimages.com/DQmbEgp3TV1i6LomjAmNmXwmxBrU3S8mXeLmj38Ubxoat24/Screenshot%20at%20May%2029%2012-52-01.png)
 
 This suggest that Steemit has an upper limit on how many the accesses per seconds it allows which makes it necessary to add additional error handling and a little `sleep`. To avoid duplication only the differences to the original version is shown.
 
@@ -146,7 +144,7 @@ For the few cases where throttling is not sufficient an error handler is added t
 
 The output of the command (for my own and  the steem account) looks just like before:
 
-<center>![Screenshot at May 29 14-02-41.png](https://cdn.steemitimages.com/DQmYbrguwQ9khfKmjp2zUNHULyqEZYM3YcSKEuTszz5kDRr/Screenshot%20at%20May%2029%2014-02-41.png)</center>
+![Screenshot at May 29 14-02-41.png](https://cdn.steemitimages.com/DQmYbrguwQ9khfKmjp2zUNHULyqEZYM3YcSKEuTszz5kDRr/Screenshot%20at%20May%2029%2014-02-41.png)
 
 However it steem-mechanize version is just about 2½ faster:
 

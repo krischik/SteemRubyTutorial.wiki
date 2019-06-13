@@ -1,4 +1,4 @@
-# Using Steem-API with Ruby Part 13 — Print Data from Steem Engine Database Table
+![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)
 
 ## Repositories
 
@@ -18,7 +18,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 ### Steem Engine
 
-<center>![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmcuU8q2NnZjUcj74ChEQDsUBdE4LNc8t9LpucE25TP7Sf/steem-engine_logo-horizontal-dark.png)</center>
+![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmcuU8q2NnZjUcj74ChEQDsUBdE4LNc8t9LpucE25TP7Sf/steem-engine_logo-horizontal-dark.png)
 
 * Project Name: Steem Engine
 * Home Page: [https://steem-engine.com](https://steem-engine.com)
@@ -30,7 +30,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 This tutorial shows how to interact with the Steem blockchain, Steem database and Steem Engine using Ruby. When accessing Steem Engine using Ruby their only one APIs available to chose: **radiator**.
 
-<center>![img_train.png](https://cdn.steemitimages.com/DQmSpZxwXGzzVWmAmWHuq4i5Q1vcG7vAPSM8dhqJzq2UmXs/img_train.png)</center>
+![img_train.png](https://cdn.steemitimages.com/DQmSpZxwXGzzVWmAmWHuq4i5Q1vcG7vAPSM8dhqJzq2UmXs/img_train.png)
 
 In this particular chapter you learn how to read a single row from the Steem Engine database tables.
 
@@ -53,7 +53,7 @@ For reader with programming experience this tutorial is **basic level**.
 
 Steem Engine allows users to add  token and contacts to the steem block chain. Currently only three predefined contracts are know: _"tokens"_, _"market"_, and "steempegged". Each contract has one or more database table to store their data.
 
-<center>![img_steem-engine_overview.png](https://cdn.steemitimages.com/DQmQTATEmyZFm8cRspRNYin2CcdYvMRbg2rUe5Cs8ZAGh8s/img_steem-engine_overview.png)</center>
+![img_steem-engine_overview.png](https://cdn.steemitimages.com/DQmQTATEmyZFm8cRspRNYin2CcdYvMRbg2rUe5Cs8ZAGh8s/img_steem-engine_overview.png)
 
 In order to read the content of a table it is necessary to know the name of database tables to query. The [Steem-Print-Print-SSC-Contract.rb](https://github.com/krischik/SteemRubyTutorial/blob/master/Scripts/Steem-Print-Print-SSC-Contract.rb) from the [previous part of the tutorial](https://steemit.com/@krischik/using-steem-api-with-ruby-part-11) prints all data of a Steem Engine contract — including the database tables used by the contract.
 
@@ -130,7 +130,7 @@ end
 
 The output of the command for the table “tokens” of the contract “tokens” is:
 
-<center>![Screenshot at Jun 06 20-03-31.png](https://cdn.steemitimages.com/DQmdYuAfc8rttHTsSEMnszsNYHGHtvaFZJNdzDyzELYb79K/Screenshot%20at%20Jun%2006%2020-03-31.png)</center>
+![Screenshot at Jun 06 20-03-31.png](https://cdn.steemitimages.com/DQmdYuAfc8rttHTsSEMnszsNYHGHtvaFZJNdzDyzELYb79K/Screenshot%20at%20Jun%2006%2020-03-31.png)
 
 The output of the command for the table “balances” of the contract “tokens” is:
 

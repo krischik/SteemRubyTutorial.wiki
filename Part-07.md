@@ -1,8 +1,4 @@
-# Using Steem-API with Ruby Part 7 — Print Posting Votes
-
-utopian-io tutorials ruby steem-api programming
-
-<center>![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)</center>
+![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
 
@@ -66,7 +62,7 @@ For reader with programming experience this tutorial is **basic level**.
 
 Information on the postings are accessed via the `get_active_votes` method of the `CondenserApi`. The method takes two parameter: the authors name and the id of the posting. Both can be extracted from the URL of the posting. As Result you get an array of voting results:
 
-<center>![Screenshot at Feb 26 16-17-18.png](https://cdn.steemitimages.com/DQmcxuPUSRvRXFj2D4mq5UTDpacnodJzqRFmh1Lk5mXedup/Screenshot%20at%20Feb%2026%2016-17-18.png)</center>
+![Screenshot at Feb 26 16-17-18.png](https://cdn.steemitimages.com/DQmcxuPUSRvRXFj2D4mq5UTDpacnodJzqRFmh1Lk5mXedup/Screenshot%20at%20Feb%2026%2016-17-18.png)
 
 | Name      | Desciption                                         |
 |-----------|----------------------------------------------------|
@@ -199,7 +195,7 @@ To avoid replications the rest of the operation is described in the radiator cha
 
 The output of the command (for the steem account) looks like this:
 
-<center>![Screenshot at Feb 26 16-36-28.png](https://cdn.steemitimages.com/DQmQzNSb7JzhnDC3X8DCnxfWYKfFWss8LZeBJXsBWXQVdwg/Screenshot%20at%20Feb%2026%2016-36-28.png)</center>
+![Screenshot at Feb 26 16-36-28.png](https://cdn.steemitimages.com/DQmQzNSb7JzhnDC3X8DCnxfWYKfFWss8LZeBJXsBWXQVdwg/Screenshot%20at%20Feb%2026%2016-36-28.png)
 
 ## Implementation using radiator
 
@@ -253,7 +249,7 @@ end
 
 The output of the command (for the steem account) looks similar to the previous output:
 
-<center>![Screenshot at Feb 26 16-46-37.png](https://cdn.steemitimages.com/DQmUNJQyFoRnJEWQCbqxUFBv3adzoNodY3abujVbh7BrTp9/Screenshot%20at%20Feb%2026%2016-46-37.png)</center>
+![Screenshot at Feb 26 16-46-37.png](https://cdn.steemitimages.com/DQmUNJQyFoRnJEWQCbqxUFBv3adzoNodY3abujVbh7BrTp9/Screenshot%20at%20Feb%2026%2016-46-37.png)
 
 This time a posting with a negative vote in red is shown.
 
@@ -271,24 +267,3 @@ This time a posting with a negative vote in red is shown.
 
 * [Using Steem-API with Ruby Part 8](https://steemit.com/@krischik/using-steem-api-with-ruby-part-8)
 
-## Proof of Work
-
-* GitHub Task: [SteemRubyTutorial Issue #9](https://github.com/krischik/SteemRubyTutorial/issues/9)
-
-## Image Source
-
-* Ruby symbol: [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruby_logo.svg), CC BY-SA 2.5.
-* Steemit logo [Wikimedia](https://commons.wikimedia.org/wiki/File:Steemit_New_Logo.png), CC BY-SA 4.0.
-* Screenshots: @krischik, CC BY-NC-SA 4.0
-
-## Beneficiary
-
-<center>![](https://cdn.steemitimages.com/DQmVbTpJiKYkUN7XWyRcR6pEKjKG8jyZ24Mp9gjFTcSBzpH/image.png)</center>
-
------
-
-<center>![comment](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/Comments.png) ![votes](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Votes.png) ![posts](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Posts.png) ![level](http://steemitimages.com/100x80/http://steemitboard.com/@krischik/Level.png) ![payout](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Payout.png) ![commented](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Commented.png) ![voted](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/voted.png)</center>
-
-<!-- vim: set wrap tabstop=8 shiftwidth=3 softtabstop=3 expandtab : -->
-<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker nospell : -->
-<!-- vim: set spell spelllang=en_gb fileencoding=utf-8 : -->

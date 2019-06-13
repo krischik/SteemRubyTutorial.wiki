@@ -6,7 +6,7 @@ A tutorial for the steem-ruby and radiator aplication programming interfaces.
 
 1. [Print Account Informations](Print-Account-Informations)
 2. [Print Account Balances](Print-Account-Balances)
-3. [Print-Global-Properties](Print-Global-Properties)
+3. [Print Global Properties](Print-Global-Properties)
 4. [Convert VESTS ⇔ Steem](Convert-VESTS-⇔-Steem)
 5. [Print Current Median History Price](Print-Current-Median-History-Price)
 6. [Print Account Balances improved](Print-Account-Balances-improved)
@@ -15,5 +15,6 @@ A tutorial for the steem-ruby and radiator aplication programming interfaces.
 9. [Print Posting Votes improved](Print-Posting-Votes-improved)
 10. [Print Account Delegation of Vesting](Print-Account-Delegation-of-Vesting)
 11. [Using Mechanize to improve performance](Using-Mechanize-to-improve-performance)
-12. [Print SteemEngine Contracts](Print-SteemEngine-Contracts)
-13. [Print SteemEngine Tables](Print-SteemEngine-Tables)
+12. [Print Steem Engine Contracts](Print-Steem-Engine-Contracts)
+13. [Print Steem Engine Tables](Print-Steem-Engine-Tables)
+14. [Query specific rows from a Steem Engine Table](Query-specific-rows-from-a-Steem-Engine-Table)

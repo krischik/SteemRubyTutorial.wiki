@@ -1,4 +1,4 @@
-<center>![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)</center>
+![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
 
 ## Repositories
 ### SteemRubyTutorial
@@ -58,7 +58,7 @@ Provided you have some programming experience this tutorial is **basic level**.
 
 In the last part of the tutorial we took a look at the account wallet where we noted that steem power is shown on STEEM and not VESTS. If you look at the screen shot again you will notice that in the last row the estimated account value is quoted in '$':
 
-<center>![Screenshot at Feb 04 142910.png](https://files.steempeak.com/file/steempeak/krischik/wacyfyC6-Screenshot20at20Feb20042014-29-10.png)</center>
+![Screenshot at Feb 04 142910.png](https://files.steempeak.com/file/steempeak/krischik/wacyfyC6-Screenshot20at20Feb20042014-29-10.png)
 
 It is important to know that this is not the account value in US$. Instead it's the account value in Steem Backed Dollars (SBD). One SBD is supposed to be about one US$ but this can vary. Which leads to the question: What is the exchange rate between SBD and STEEM?
 
@@ -68,11 +68,11 @@ What is documented is `get_current_median_history_price`. This value is a rollin
 
 The `get_current_median_history_price` can be read using call to the `Condenser_Api` API. As you can see it returns not one but two values called `base` and `quote` and they are both ridiculously large:
 
-<center>![Screenshot at Feb 12 081252.png](https://files.steempeak.com/file/steempeak/krischik/wCoppn7g-Screenshot20at20Feb20122008-12-52.png)</center>
+![Screenshot at Feb 12 081252.png](https://files.steempeak.com/file/steempeak/krischik/wCoppn7g-Screenshot20at20Feb20122008-12-52.png)
 
 How they are used isn't documented but it's possible to deduct the usage from the types: `base` is in SDB and `quote` in STEEM so a division is the way to go:
 
-<center>![sbd=steem\frac{base}{quote}](https://files.steempeak.com/file/steempeak/krischik/UOoLKias-Steem_to_SBD.png)</center>
+![sbd=steem\frac{base}{quote}](https://files.steempeak.com/file/steempeak/krischik/UOoLKias-Steem_to_SBD.png)
 
 ## Implementation using steem-ruby
 
@@ -132,7 +132,7 @@ puts ("1.000 SBD   = %1$15.3f STEEM") % (1.0 / Conversion_Rate_Steem)
 
 The output of the command (for the steem account) looks like this:
 
-<center>![Screenshot at Feb 12 143024.png](https://files.steempeak.com/file/steempeak/krischik/j1lLcMQK-Screenshot20at20Feb20122014-30-24.png)</center>
+![Screenshot at Feb 12 143024.png](https://files.steempeak.com/file/steempeak/krischik/j1lLcMQK-Screenshot20at20Feb20122014-30-24.png)
 
 ## Implementation using radiator
 
@@ -192,7 +192,7 @@ puts ("1.000 SBD   = %1$15.3f STEEM") % (1.0 / Conversion_Rate_Steem)
 
 The output of the command (for the steem account) looks identical to the previous output:
 
-<center>![Screenshot at Feb 12 143118.png](https://files.steempeak.com/file/steempeak/krischik/4lqTXfUp-Screenshot20at20Feb20122014-31-18.png)</center>
+![Screenshot at Feb 12 143118.png](https://files.steempeak.com/file/steempeak/krischik/4lqTXfUp-Screenshot20at20Feb20122014-31-18.png)
 
 # Curriculum
 

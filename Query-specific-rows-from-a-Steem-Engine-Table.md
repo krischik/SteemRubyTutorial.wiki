@@ -172,7 +172,7 @@ I have chosen the BEER token from @beerlover as it's the only token I hold.
 
 ### The »balances« table
 
-The »balances« table holds the current token in the users wallets. The balances can be queried by account and by token. 
+The »balances« table holds the current token in the users wallets. The balances can be queried by account and by token.
 
 #### query balances by account name
 
@@ -190,7 +190,7 @@ To get all balances of an account you query by column name `symbol`. For the sam
 
 The »metrics« table holds the current value in STEEM of the token on the [Steem Engine Market](https://steem-engine.com/?p=market&t=BEER).
 
-![Screenshot at Jun 12 10-14-37.png](https://cdn.steemitimages.com/DQmXPQhdpA92fu9fHcWh1qMTNgoKYSo2YdTQnxBGS5zxxWr/Screenshot%20at%20Jun%2012%2010-14-37.png) 
+![Screenshot at Jun 12 10-14-37.png](https://cdn.steemitimages.com/DQmXPQhdpA92fu9fHcWh1qMTNgoKYSo2YdTQnxBGS5zxxWr/Screenshot%20at%20Jun%2012%2010-14-37.png)
 
 ![Steem Engine Market.png](https://cdn.steemitimages.com/DQmXLWT21hjP2zxx2k2fVzYDr26Sz22wPTTk1tQHGHu2ybc/image.png)
 
@@ -200,12 +200,12 @@ A future tutorial will show how to combine all these information to further impr
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 13](https://steemit.com/@krischik/using-steem-api-with-ruby-part-13)
+* [Using Steem-API with Ruby Part 13](https://peakd.com/@krischik/using-steem-api-with-ruby-part-13)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 15](https://steemit.com/@krischik/using-steem-api-with-ruby-part-15)
+* [Using Steem-API with Ruby Part 15](https://peakd.com/@krischik/using-steem-api-with-ruby-part-15)

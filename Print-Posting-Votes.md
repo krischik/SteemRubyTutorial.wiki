@@ -257,12 +257,12 @@ This time a posting with a negative vote in red is shown.
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 6](https://steemit.com/@krischik/using-steem-api-with-ruby-part-6)
+* [Using Steem-API with Ruby Part 6](https://peakd.com/@krischik/using-steem-api-with-ruby-part-6)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 8](https://steemit.com/@krischik/using-steem-api-with-ruby-part-8)
+* [Using Steem-API with Ruby Part 8](https://peakd.com/@krischik/using-steem-api-with-ruby-part-8)

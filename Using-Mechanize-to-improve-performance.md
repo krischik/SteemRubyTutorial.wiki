@@ -50,7 +50,7 @@ For reader with programming experience this tutorial is **basic level**.
 
 ## Tutorial Contents
 
-Printing all delegation from and to a list of accounts, as shown in the [last tutorial](https://steemit.com/@krischik/using-steem-api-with-ruby-part-10), hast proven to be a time consuming operation — easily lasting over an hour.
+Printing all delegation from and to a list of accounts, as shown in the [last tutorial](https://peakd.com/@krischik/using-steem-api-with-ruby-part-10), hast proven to be a time consuming operation — easily lasting over an hour.
 
 On way to improve performance is to skip over the delegations of the “steem” account who delegates to most accounts below a steem power of ≈30000 VEST / 15 STEEM. This brings the run time down to about half an hour. Which is still a lot.
 
@@ -157,12 +157,12 @@ However it steem-mechanize version is just about 2½ faster:
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 10](https://steemit.com/@krischik/using-steem-api-with-ruby-part-10)
+* [Using Steem-API with Ruby Part 10](https://peakd.com/@krischik/using-steem-api-with-ruby-part-10)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 12](https://steemit.com/@krischik/using-steem-api-with-ruby-part-12)
+* [Using Steem-API with Ruby Part 12](https://peakd.com/@krischik/using-steem-api-with-ruby-part-12)

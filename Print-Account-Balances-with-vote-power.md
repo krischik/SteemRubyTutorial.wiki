@@ -47,20 +47,20 @@ For reader with programming experience this tutorial is **basic level**.
 
 Estimating the vote value is a rather complex process involving all of the following variables:
 
-| Name			    | API						| Description				|
+| Name                      | API                                               | Description                           |
 |---------------------------|---------------------------------------------------|---------------------------------------|
-|`weight`		    |chosen by the user					|Weight of vote in %. ¹			|
-|current `voting_power`²    |calculated from the voting power of the  last vote	|Current voting power in %. ¹		|
-|last_vote_time		    |DatabaseApi.get_accounts				|Last time the user voted in UTC.	|
-|last `voting_power`²	    |DatabaseApi.get_accounts				|Voting power at last vote in %. ¹	|
-|`vesting_shares`	    |DatabaseApi.get_accounts				|VESTS owned by account			|
-|`received_vesting_shares`  |DatabaseApi.get_accounts				|VESTS delegated from other accounts	|
-|`delegated_vesting_shares` |DatabaseApi.get_accounts				|VESTS delegated to other accounts	|
-|`recent_claims`	    |CondenserApi.get_reward_fund			|Recently made claims on reward pool	|
-|`reward_balance`	    |CondenserApi.get_reward_fund			|Reward pool				|
-|`sbd_median_price`	    |calulated from base and quote			|Conversion rate steem ⇔ SBD		|
-|`base`			    |CondenserApi.get_current_median_history_price	|Conversion rate steem ⇔ SBD		|
-|`quote`		    |CondenserApi.get_current_median_history_price	|Conversion rate steem ⇔ SBD		|
+|`weight`                   |chosen by the user                                 |Weight of vote in %. ¹                 |
+|current `voting_power`²    |calculated from the voting power of the  last vote |Current voting power in %. ¹           |
+|last_vote_time             |DatabaseApi.get_accounts                           |Last time the user voted in UTC.       |
+|last `voting_power`²       |DatabaseApi.get_accounts                           |Voting power at last vote in %. ¹      |
+|`vesting_shares`           |DatabaseApi.get_accounts                           |VESTS owned by account                 |
+|`received_vesting_shares`  |DatabaseApi.get_accounts                           |VESTS delegated from other accounts    |
+|`delegated_vesting_shares` |DatabaseApi.get_accounts                           |VESTS delegated to other accounts      |
+|`recent_claims`            |CondenserApi.get_reward_fund                       |Recently made claims on reward pool    |
+|`reward_balance`           |CondenserApi.get_reward_fund                       |Reward pool                            |
+|`sbd_median_price`         |calulated from base and quote                      |Conversion rate steem ⇔ SBD            |
+|`base`                     |CondenserApi.get_current_median_history_price      |Conversion rate steem ⇔ SBD            |
+|`quote`                    |CondenserApi.get_current_median_history_price      |Conversion rate steem ⇔ SBD            |
 
 **Notes:**
 
@@ -108,7 +108,7 @@ Since `DatabaseApi.get_accounts` of steem-api doesn't return the `voting_power` 
 
 ## Implementation using radiator
 
-`Steem-Print-Balances.rb` has been explained before in [Part 2](https://steemit.com/@krischik/using-steem-api-with-ruby-part-2) and [Part 6](https://steemit.com/@krischik/using-steem-api-with-ruby-part-6) of the tutorial and to avoid redundancy only the new functionality is described.
+`Steem-Print-Balances.rb` has been explained before in [Part 2](https://peakd.com/@krischik/using-steem-api-with-ruby-part-2) and [Part 6](https://steemit.com/@krischik/using-steem-api-with-ruby-part-6) of the tutorial and to avoid redundancy only the new functionality is described.
 
 Follow this link to Github for the complete script with comments and syntax highlighting : [Steem-Print-Balances.rb](https://github.com/krischik/SteemRubyTutorial/blob/master/Scripts/Steem-Print-Balances.rb).
 
@@ -212,12 +212,12 @@ The current vote value is printed in red as a vote power is not at it's maximum.
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 5](https://steemit.com/@krischik/using-steem-api-with-ruby-part-7)
+* [Using Steem-API with Ruby Part 5](https://peakd.com/@krischik/using-steem-api-with-ruby-part-7)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 7](https://steemit.com/@krischik/using-steem-api-with-ruby-part-9)
+* [Using Steem-API with Ruby Part 7](https://peakd.com/@krischik/using-steem-api-with-ruby-part-9)

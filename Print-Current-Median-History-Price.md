@@ -76,7 +76,7 @@ How they are used isn't documented but it's possible to deduct the usage from th
 
 ## Implementation using steem-ruby
 
-Reading the `get_current_median_history_price` is pretty straight forward and similar to what you have learned [Part 3](https://steemit.com/@krischik/using-steem-api-with-ruby-part-3). The actual code samples are rather short after this much theory.
+Reading the `get_current_median_history_price` is pretty straight forward and similar to what you have learned [Part 3](https://peakd.com/@krischik/using-steem-api-with-ruby-part-3). The actual code samples are rather short after this much theory.
 
 -----
 
@@ -198,12 +198,12 @@ The output of the command (for the steem account) looks identical to the previou
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 4](https://steemit.com/@krischik/using-steem-api-with-ruby-part-4)
+* [Using Steem-API with Ruby Part 4](https://peakd.com/@krischik/using-steem-api-with-ruby-part-4)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 6](https://steemit.com/@krischik/using-steem-api-with-ruby-part-6)
+* [Using Steem-API with Ruby Part 6](https://peakd.com/@krischik/using-steem-api-with-ruby-part-6)

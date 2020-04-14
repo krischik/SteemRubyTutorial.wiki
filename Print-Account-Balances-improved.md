@@ -53,10 +53,10 @@ gem install radiator
 
 This part of the tutorial builds on several previous parts:
 
-* [Using Steem-API with Ruby Part 2 — Print Account Balances](https://steemit.com/@krischik/using-steem-api-with-ruby-part-2)
-* [Using Steem-API with Ruby Part 3 — Print Dynamic Global Properties](https://steemit.com/@krischik/using-steem-api-with-ruby-part-3)
-* [Using Steem-API with Ruby Part 4 — Convert VESTS ⇔ Steem](https://steemit.com/@krischik/using-steem-api-with-ruby-part-4)
-* [Using Steem-API with Ruby Part 5 — Print Current Median History Price](https://steemit.com/@krischik/using-steem-api-with-ruby-part-5)
+* [Using Steem-API with Ruby Part 2 — Print Account Balances](https://peakd.com/@krischik/using-steem-api-with-ruby-part-2)
+* [Using Steem-API with Ruby Part 3 — Print Dynamic Global Properties](https://peakd.com/@krischik/using-steem-api-with-ruby-part-3)
+* [Using Steem-API with Ruby Part 4 — Convert VESTS ⇔ Steem](https://peakd.com/@krischik/using-steem-api-with-ruby-part-4)
+* [Using Steem-API with Ruby Part 5 — Print Current Median History Price](https://peakd.com/@krischik/using-steem-api-with-ruby-part-5)
 
 If there is anything not clear you can ask in the comments.
 
@@ -66,7 +66,7 @@ For reader with programming experience this tutorial is **basic level**.
 
 ## Tutorial Contents
 
-In [Part 2](https://steemit.com/@krischik/using-steem-api-with-ruby-part-2) of the tutorial the account balances where printed out the following way:
+In [Part 2](https://peakd.com/@krischik/using-steem-api-with-ruby-part-2) of the tutorial the account balances where printed out the following way:
 
 ![Screenshot at Jan 27 17-44-59.png](https://ipfs.busy.org/ipfs/Qma1erQisKUvvKqAPLKFJTuNYGjjRkckzZK1DVgXbQD3AU)
 
@@ -266,7 +266,7 @@ The magic all happens in the `%` operator which calls `sprintf` to create the fo
       end
 ```
 
-The arithmetic operators have changed slightly since [Part 2](https://steemit.com/@krischik/using-steem-api-with-ruby-part-2).
+The arithmetic operators have changed slightly since [Part 2](https://peakd.com/@krischik/using-steem-api-with-ruby-part-2).
 
 1. There is now an operator method for all four base functions.
 2. Both amounts are checked that if they have the same asset type (which is mathematically correct).
@@ -467,12 +467,12 @@ The output of the command (for the steem account) looks identical to the previou
 # Curriculum
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 5](https://steemit.com/@krischik/using-steem-api-with-ruby-part-5)
+* [Using Steem-API with Ruby Part 5](https://peakd.com/@krischik/using-steem-api-with-ruby-part-5)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 7](https://steemit.com/@krischik/using-steem-api-with-ruby-part-7)
+* [Using Steem-API with Ruby Part 7](https://peakd.com/@krischik/using-steem-api-with-ruby-part-7)

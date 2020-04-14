@@ -132,12 +132,12 @@ The 2nd important attribute is the  table attribute the end of the output which 
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 11](https://steemit.com/@krischik/using-steem-api-with-ruby-part-11)
+* [Using Steem-API with Ruby Part 11](https://peakd.com/@krischik/using-steem-api-with-ruby-part-11)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 13](https://steemit.com/@krischik/using-steem-api-with-ruby-part-13)
+* [Using Steem-API with Ruby Part 13](https://peakd.com/@krischik/using-steem-api-with-ruby-part-13)

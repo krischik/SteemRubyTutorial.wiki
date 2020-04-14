@@ -186,10 +186,10 @@ With the radiator implementation the access of delegation from a given list of a
 A class to hold a vesting delegation values. The vesting
 holds the following values
 
-* **id**		   [Number]  ID unique to all delegations.
-* **delegator**		   [String]  Account name of the account who delegates
-* **delegatee**		   [String]  Account name of the account who is delegates to
-* **vesting_shares**	   [Amount]  the actual amount in VESTS
+* **id**                   [Number]  ID unique to all delegations.
+* **delegator**            [String]  Account name of the account who delegates
+* **delegatee**            [String]  Account name of the account who is delegates to
+* **vesting_shares**       [Amount]  the actual amount in VESTS
 * **min_delegation_time**  [Time]    Start of delegation
 
 ```ruby
@@ -580,12 +580,12 @@ The output of the command (for my and the steampeak account) looks like this:
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 9](https://steemit.com/@krischik/using-steem-api-with-ruby-part-9)
+* [Using Steem-API with Ruby Part 9](https://peakd.com/@krischik/using-steem-api-with-ruby-part-9)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 11](https://steemit.com/@krischik/using-steem-api-with-ruby-part-11)
+* [Using Steem-API with Ruby Part 11](https://peakd.com/@krischik/using-steem-api-with-ruby-part-11)

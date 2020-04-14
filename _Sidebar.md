@@ -4,3 +4,4 @@
 1. [Votes](Votes)
 1. [Delegation](Delegation)
 1. [Steem Engine](Steem-Engine)
+1. [Hive](Hive)

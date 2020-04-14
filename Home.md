@@ -27,3 +27,5 @@ A tutorial for the steem-ruby and radiator aplication programming interfaces.
     1. [Query specific rows from a Steem Engine Table](Query-specific-rows-from-a-Steem-Engine-Table)
     1. [Print Steem Engine Token values](Print-Steem-Engine-Token-values)
     1. [Print Steem Engine Token balances](Print-Steem-Engine-Token-balances)
+1. [Hive](Hive)
+    1. [Steem Config](Steem-Config)

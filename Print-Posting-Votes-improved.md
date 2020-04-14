@@ -31,7 +31,7 @@ This tutorial shows how to interact with the Steem blockchain and Steem database
 
 Since both APIs have advantages and disadvantages sample code for both APIs will be provided so the reader can decide which is more suitable.
 
-This instalment teaches how to calculate the estimated values of all votes on all posting. How we get the lost was already described in [Part 7](https://steemit.com/@krischik/using-steem-api-with-ruby-part-7)
+This instalment teaches how to calculate the estimated values of all votes on all posting. How we get the lost was already described in [Part 7](https://peakd.com/@krischik/using-steem-api-with-ruby-part-7)
 
 ## Requirements
 
@@ -58,11 +58,11 @@ For reader with programming experience this tutorial is **basic level**.
 
 ## Tutorial Contents
 
-Calculating the vote value is fairly easy as the `rshares` of each vote are calculated when the vote is cast and is then stored. As explained in [Part 7](https://steemit.com/@krischik/using-steem-api-with-ruby-part-7) they can be accessed via `get_active_votes` method of the `CondenserApi`:
+Calculating the vote value is fairly easy as the `rshares` of each vote are calculated when the vote is cast and is then stored. As explained in [Part 7](https://peakd.com/@krischik/using-steem-api-with-ruby-part-7) they can be accessed via `get_active_votes` method of the `CondenserApi`:
 
 ![Screenshot at Feb 26 16-17-18.png](https://cdn.steemitimages.com/DQmcxuPUSRvRXFj2D4mq5UTDpacnodJzqRFmh1Lk5mXedup/Screenshot%20at%20Feb%2026%2016-17-18.png)
 
-All that is needed is to calculate the estimate with the formula explained in [Part 8](https://steemit.com/@krischik/using-steem-api-with-ruby-part-8):
+All that is needed is to calculate the estimate with the formula explained in [Part 8](https://peakd.com/@krischik/using-steem-api-with-ruby-part-8):
 
 ![estimate = \frac{rshares}{recent\_claims \times reward\_balance \times sbd\_median\_price}](https://cdn.steemitimages.com/DQmQjroDqHAcPmS2zMUPphmMCKwz3FZFD9qB428iyhFKo8e/Estimate.png)
 
@@ -171,7 +171,7 @@ Create a colourised string from the instance. The vote percentages and estimate 
    end
 ```
 
-The method which print the list a vote values from [Part 7](https://steemit.com/@krischik/using-steem-api-with-ruby-part-7) has been enhanced to sum up and print the estimates.
+The method which print the list a vote values from [Part 7](https://peakd.com/@krischik/using-steem-api-with-ruby-part-7) has been enhanced to sum up and print the estimates.
 
 ```ruby
    Contract ArrayOf[HashOf[String => Or[String, Num]] ] => nil
@@ -283,12 +283,12 @@ In this output there is a 100% down vote from @camillesteemer — a well know do
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 8](https://steemit.com/@krischik/using-steem-api-with-ruby-part-5)
+* [Using Steem-API with Ruby Part 8](https://peakd.com/@krischik/using-steem-api-with-ruby-part-5)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 10](https://steemit.com/@krischik/using-steem-api-with-ruby-part-7)
+* [Using Steem-API with Ruby Part 10](https://peakd.com/@krischik/using-steem-api-with-ruby-part-7)

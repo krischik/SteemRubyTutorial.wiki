@@ -176,7 +176,7 @@ The class contructor create instance form Steem Engine JSON object. Numeric data
          end
 ```
 
-Create a colorized string showing the current STEEMP value of the token. STEEMP us a steem engie token that can be exchanged 1:1, minus a 1% transaction fee, to STEEM. It's STEEMP which gives the token on Steem Engine it's value. 
+Create a colorized string showing the current STEEMP value of the token. STEEMP us a steem engie token that can be exchanged 1:1, minus a 1% transaction fee, to STEEM. It's STEEMP which gives the token on Steem Engine it's value.
 
 The current highest bid is printed green, the current lowest asking price us printed in red and the last price of an actual transaction is printed on blue.
 
@@ -226,7 +226,7 @@ Unless the value is close to 0, then the value is greyed out. Reminder: Never us
          end
 ```
 
-Read the metric of a single token form the Steem Engine database and convert it into a `SCC::Metric` instance. The method `Steem_Engine.contracts_api.find_one` method is described in [Part 13](https://steemit.com/@krischik/using-steem-api-with-ruby-part-13). 
+Read the metric of a single token form the Steem Engine database and convert it into a `SCC::Metric` instance. The method `Steem_Engine.contracts_api.find_one` method is described in [Part 13](https://peakd.com/@krischik/using-steem-api-with-ruby-part-13).
 
 ```ruby
          class << self
@@ -252,7 +252,7 @@ Read the metric of a single token form the Steem Engine database and convert it 
             end
 ```
 
-Read the metrics of all tokens form the Steem Engine database and convert it into a `SCC::Metric` instance. The method `Steem_Engine.contracts_api.find_one` method is described in [Part 14](https://steemit.com/@krischik/using-steem-api-with-ruby-part-14). 
+Read the metrics of all tokens form the Steem Engine database and convert it into a `SCC::Metric` instance. The method `Steem_Engine.contracts_api.find_one` method is described in [Part 14](https://peakd.com/@krischik/using-steem-api-with-ruby-part-14).
 
 ```ruby
             ##
@@ -326,15 +326,15 @@ The output of the command looks like this:
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 14](https://steemit.com/@krischik/using-steem-api-with-ruby-part-14)
+* [Using Steem-API with Ruby Part 14](https://peakd.com/@krischik/using-steem-api-with-ruby-part-14)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 16](https://steemit.com/@krischik/using-steem-api-with-ruby-part-16)
+* [Using Steem-API with Ruby Part 16](https://peakd.com/@krischik/using-steem-api-with-ruby-part-16)
 
 ## Proof of Work
 

@@ -268,7 +268,7 @@ In addition to this method the [balance class](https://github.com/krischik/Steem
 
 Most of the [Steem-Print-Balances.rb](https://github.com/krischik/SteemRubyTutorial/blob/master/Scripts/Steem-Print-Balances.rb) script has already been described in [Print Account Balances improved](Documents/Part-06.md) and there are only few changes needed to print the steem engine balances as well:
 
-Most of the functionality is not encapsulated in classes which have been explained previously. All that is needed is to `require` those classes. 
+Most of the functionality is not encapsulated in classes which have been explained previously. All that is needed is to `require` those classes.
 
 ```ruby
 require_relative 'Radiator/Amount'
@@ -332,15 +332,15 @@ to now printing the values of the Steem Engine Token as well:
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 15](https://steemit.com/@krischik/using-steem-api-with-ruby-part-15)
+* [Using Steem-API with Ruby Part 15](https://peakd.com/@krischik/using-steem-api-with-ruby-part-15)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 17](https://steemit.com/@krischik/using-steem-api-with-ruby-part-17)
+* [Using Steem-API with Ruby Part 17](https://peakd.com/@krischik/using-steem-api-with-ruby-part-17)
 
 ## Proof of Work
 

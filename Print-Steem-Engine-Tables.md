@@ -55,7 +55,7 @@ Steem Engine allows users to add  token and contacts to the steem block chain. C
 
 ![img_steem-engine_overview.png](https://cdn.steemitimages.com/DQmQTATEmyZFm8cRspRNYin2CcdYvMRbg2rUe5Cs8ZAGh8s/img_steem-engine_overview.png)
 
-In order to read the content of a table it is necessary to know the name of database tables to query. The [Steem-Print-Print-SSC-Contract.rb](https://github.com/krischik/SteemRubyTutorial/blob/master/Scripts/Steem-Print-Print-SSC-Contract.rb) from the [previous part of the tutorial](https://steemit.com/@krischik/using-steem-api-with-ruby-part-11) prints all data of a Steem Engine contract — including the database tables used by the contract.
+In order to read the content of a table it is necessary to know the name of database tables to query. The [Steem-Print-Print-SSC-Contract.rb](https://github.com/krischik/SteemRubyTutorial/blob/master/Scripts/Steem-Print-Print-SSC-Contract.rb) from the [previous part of the tutorial](https://peakd.com/@krischik/using-steem-api-with-ruby-part-11) prints all data of a Steem Engine contract — including the database tables used by the contract.
 
 The table names are found in the aptly named attribute “tables”. Each table name is prefixed with their contract name. Presumably to make them unique throughout the system. Here a list of the currently known tables names:
 
@@ -80,7 +80,7 @@ Im this part of the tutorial`Contracts.find_one` is used to access the row of an
 
 **contract**: The name of the contract. As mentione there are currently three known contracts: _"tokens"_, _"market"_, and _"steempegged"_.
 **table**: The name of the tables to query. See below.
-**query**: A list of column names and values. 
+**query**: A list of column names and values.
 
 -----
 
@@ -142,12 +142,12 @@ From those output you can learn the names of the columns of the database and bot
 
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 12](https://steemit.com/@krischik/using-steem-api-with-ruby-part-12)
+* [Using Steem-API with Ruby Part 12](https://peakd.com/@krischik/using-steem-api-with-ruby-part-12)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 13](https://steemit.com/@krischik/using-steem-api-with-ruby-part-14)
+* [Using Steem-API with Ruby Part 13](https://peakd.com/@krischik/using-steem-api-with-ruby-part-14)

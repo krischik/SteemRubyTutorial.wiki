@@ -164,12 +164,12 @@ The output of the command (for the steem account) looks identical to the previou
 # Curriculum
 ## First tutorial
 
-* [Using Steem-API with Ruby Part 1](https://steemit.com/@krischik/using-steem-api-with-ruby-part-1)
+* [Using Steem-API with Ruby Part 1](https://peakd.com/@krischik/using-steem-api-with-ruby-part-1)
 
 ## Previous tutorial
 
-* [Using Steem-API with Ruby Part 2](https://steemit.com/@krischik/using-steem-api-with-ruby-part-2)
+* [Using Steem-API with Ruby Part 2](https://peakd.com/@krischik/using-steem-api-with-ruby-part-2)
 
 ## Next tutorial
 
-* [Using Steem-API with Ruby Part 4](https://steemit.com/@krischik/using-steem-api-with-ruby-part-4)
+* [Using Steem-API with Ruby Part 4](https://peakd.com/@krischik/using-steem-api-with-ruby-part-4)

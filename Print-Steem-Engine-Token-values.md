@@ -1,4 +1,4 @@
-<center>![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)</center>
+![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)
 
 ## Repositories
 
@@ -18,7 +18,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 ### Steem Engine
 
-<center>![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmX4qGaoCAVRSjMC5ZyCwgcQKXqbKM3KqwuBUMH1qLxXFz/steem-engine_logo-horizontal-dark.png)</center>
+![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmX4qGaoCAVRSjMC5ZyCwgcQKXqbKM3KqwuBUMH1qLxXFz/steem-engine_logo-horizontal-dark.png)
 
 * Project Name: Steem Engine
 * Home Page: [https://steem-engine.com](https://steem-engine.com)
@@ -30,7 +30,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 This tutorial shows how to interact with the Steem blockchain, Steem database and Steem Engine using Ruby. When accessing Steem Engine using Ruby their only one APIs available to chose: **radiator**.
 
-<center>![img_train-dark.png](https://cdn.steemitimages.com/DQmQjPngbfPaKwQ9VEjZcGQPWkFsSXPbvssuPGzuasmDjzA/img_train-dark.png)</center>
+![img_train-dark.png](https://cdn.steemitimages.com/DQmQjPngbfPaKwQ9VEjZcGQPWkFsSXPbvssuPGzuasmDjzA/img_train-dark.png)
 
 In this particular chapter you learn how to read the current exchange rates for steem engine token.
 
@@ -320,7 +320,7 @@ end
 
 The output of the command looks like this:
 
-<center>![Screenshot at Jul 12 11-03-41.png](https://cdn.steemitimages.com/DQmYBXgGadLiCz86Adfjtp4jiPL5DUULzJN12mYV652Su24/Screenshot%20at%20Jul%2012%2011-03-41.png)</center>
+![Screenshot at Jul 12 11-03-41.png](https://cdn.steemitimages.com/DQmYBXgGadLiCz86Adfjtp4jiPL5DUULzJN12mYV652Su24/Screenshot%20at%20Jul%2012%2011-03-41.png)
 
 # Curriculum
 
@@ -335,20 +335,3 @@ The output of the command looks like this:
 ## Next tutorial
 
 * [Using Steem-API with Ruby Part 16](https://peakd.com/@krischik/using-steem-api-with-ruby-part-16)
-
-## Proof of Work
-
-* GitHub: [SteemRubyTutorial Issue #17](https://github.com/krischik/SteemRubyTutorial/issues/17)
-
-## Image Source
-
-* Ruby symbol: [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruby_logo.svg), CC BY-SA 2.5.
-* Steemit logo [Wikimedia](https://commons.wikimedia.org/wiki/File:Steemit_New_Logo.png), CC BY-SA 4.0.
-* Steem Engine logo [Steem Engine](https://steem-engine.com)
-* Screenshots: @krischik, CC BY-NC-SA 4.0
-
-## Beneficiary
-
-<center>![](https://cdn.steemitimages.com/DQmNXFyZpUJYvdKZWxSrU99EFHSdyqaPUErirkWZ7Zet4Ar/image.png)</center>
-
-<center>![comment](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/Comments.png?2) ![votes](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Votes.png?2) ![posts](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Posts.png?2) ![level](http://steemitimages.com/100x80/http://steemitboard.com/@krischik/Level.png?2) ![payout](http://steemitimages.com/70x80/http://steemitboard.com/@krischik/Payout.png?2) ![commented](http://steemitimages.com/60x70/http://steemitboard.com/@krischik/Commented.png?2) ![voted](https://steemitimages.com/50x60/http://steemitboard.com/@krischik/voted.png?2)</center>

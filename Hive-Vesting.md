@@ -1,9 +1,3 @@
-# Using Steem-API with Ruby Part 20 — Access Hive Blockchain 2
-
-ruby hive hive-api steem-api programming tutorials palnet marlians stem neoxian
-
-In this tutorial we will look at using coins and **steem-mechanize** API on the hive blockchain.
-
 <center>![Hive_Steem_Ruby_Engine.png](https://files.peakd.com/file/peakd-hive/krischik/ve2qoADQ-Hive_Steem_Ruby_Engine.png)</center>
 
 ## Repositories
@@ -281,23 +275,3 @@ The output of the command (for the steem blockchain) looks missing the anthonyad
 ## Next tutorial
 
 * [Using Steem-API with Ruby Part 21](https://peakd.com/@krischik/using-steem-api-with-ruby-part-20)
-
-## Proof of Work
-
-* GitHub: [SteemRubyTutorial Issue #22](https://github.com/krischik/SteemRubyTutorial/issues/22)
-
-## Image Source
-
-* Ruby symbol: [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruby_logo.svg), CC BY-SA 2.5.
-* Steemit logo: [Wikimedia](https://commons.wikimedia.org/wiki/File:Steemit_New_Logo.png), CC BY-SA 4.0.
-* Hive logo: [Hive Band Assets](https://hive.io/brand), CC BY-SA 4.0.
-* Steem Engine logo: [Steem Engine](https://steem-engine.com)
-* Screenshots: @krischik, CC BY-NC-SA 4.0
-
------
-
-<center>![posts5060.png](https://files.steempeak.com/file/steempeak/krischik/JaSBtA1B-posts-50-60.png)![comments5870.png](https://files.steempeak.com/file/steempeak/krischik/3zh0hy1H-comments-58-70.png)![votes6680.png](https://files.steempeak.com/file/steempeak/krischik/VVR0lQ3T-votes-66-80.png)![level9090.png](https://files.steempeak.com/file/steempeak/krischik/K8PLgaRh-level-90-90.png)![payout6680.png](https://files.steempeak.com/file/steempeak/krischik/EKjrC9xN-payout-66-80.png)![commented5870.png](https://files.steempeak.com/file/steempeak/krischik/bMY0fJGX-commented-58-70.png)![voted5060.png](https://files.steempeak.com/file/steempeak/krischik/P5yFKQ8S-voted-50-60.png)</center>
-
-<!-- vim: set wrap tabstop=8 shiftwidth=3 softtabstop=3 expandtab : -->
-<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker nospell : -->
-<!-- vim: set spell spelllang=en_gb fileencoding=utf-8 : -->

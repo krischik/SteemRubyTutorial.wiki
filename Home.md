@@ -28,5 +28,5 @@ A tutorial for the steem-ruby and radiator application programming interfaces.
     1. [Print Steem Engine Token values](Print-Steem-Engine-Token-values)
     1. [Print Steem Engine Token balances](Print-Steem-Engine-Token-balances)
 1. [Hive](Hive)
-    1. [Steem Config](Steem-Config)
+    1. [Hive Config](Hive-Config)
     1. [Hive Vesting](Hive-Vesting)

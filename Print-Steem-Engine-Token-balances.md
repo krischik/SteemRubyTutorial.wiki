@@ -1,8 +1,3 @@
-# Using Steem-API with Ruby Part 16 — Print Steem Engine Token balances
-
-utopian-io tutorials ruby steem-api programming
-utopian.pay
-
 <center>![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)</center>
 
 ## Repositories

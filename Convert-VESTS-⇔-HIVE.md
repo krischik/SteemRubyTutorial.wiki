@@ -1,4 +1,4 @@
-<center>![Hive_Steem_Ruby_Engine.png](https://files.peakd.com/file/peakd-hive/krischik/ve2qoADQ-Hive_Steem_Ruby_Engine.png)</center>
+![Hive_Steem_Ruby_Engine.png](https://files.peakd.com/file/peakd-hive/krischik/ve2qoADQ-Hive_Steem_Ruby_Engine.png)
 
 ## Repositories
 
@@ -204,7 +204,7 @@ Print the result using the the correct symbols for the requested chain
 
 The output of the command (for the steem account) looks like this:
 
-<center>![Screenshot at Apr 30 154031.png](https://files.peakd.com/file/peakd-hive/krischik/ehErK4Vf-Screenshot20at20Apr20302015-40-31.png)</center>
+![Screenshot at Apr 30 154031.png](https://files.peakd.com/file/peakd-hive/krischik/ehErK4Vf-Screenshot20at20Apr20302015-40-31.png)
 
 ## Implementation using radiator
 
@@ -262,7 +262,7 @@ Print the result using the the correct symbols for the requested chain
 
 The output of the command (for the steem account) looks identical to the previous output:
 
-<center>![Screenshot at Apr 30 154229.png](https://files.peakd.com/file/peakd-hive/krischik/U7hWvT6U-Screenshot20at20Apr20302015-42-29.png)</center>
+![Screenshot at Apr 30 154229.png](https://files.peakd.com/file/peakd-hive/krischik/U7hWvT6U-Screenshot20at20Apr20302015-42-29.png)
 
 # Curriculum
 

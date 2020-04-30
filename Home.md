@@ -2,7 +2,7 @@
 
 A tutorial for the steem-ruby and radiator application programming interfaces.
 
-![Steemit_Ruby_Engine.png](https://images.hive.blog/p/8SzwQc8j2KJZo6c43w4BYMq3Z45dLesHCsGJGEjt68cZymSv7udGU9Reb1MfWcSW7kpq8Ys7MCf7oHmt554tU3Y6Cff9qEJHSZDdmbuhRMpip8YBEVU?width=800&height=600&format=webp&mode=fit)
+![Hive.png](https://files.peakd.com/file/peakd-hive/krischik/ve2qoADQ-Hive_Steem_Ruby_Engine.png)
 
 ## Chapter
 [Home](Home)

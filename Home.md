@@ -30,3 +30,4 @@ A tutorial for the steem-ruby and radiator application programming interfaces.
 1. [Hive](Hive)
     1. [Hive Config](Hive-Config)
     1. [Hive Vesting](Hive-Vesting)
+    1. [Convert VESTS ⇔ HIVE](Convert-VESTS-⇔-HIVE)

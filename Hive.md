@@ -1,4 +1,4 @@
-![Hive.png](https://files.peakd.com/file/peakd-hive/krischik/ve2qoADQ-Hive_Steem_Ruby_Engine.png)
-1. [Steem Config](Steem-Config)
-1. [Print Current Median History Price](Print-Current-Median-History-Price)
-1. [Print Account Balances improved](Print-Account-Balances-improved)
+![Hive_Steem_Ruby_Engine.png](https://files.peakd.com/file/peakd-hive/krischik/ve2qoADQ-Hive_Steem_Ruby_Engine.png)
+1. [Hive Config](Hive-Config)
+1. [Hive Vesting](Hive-Vesting)
+1. [Convert VESTS ⇔ HIVE](Convert-VESTS-⇔-HIVE)

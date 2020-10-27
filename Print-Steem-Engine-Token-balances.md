@@ -1,9 +1,4 @@
-# Using Steem-API with Ruby Part 16 — Print Steem Engine Token balances
-
-utopian-io tutorials ruby steem-api programming
-utopian.pay
-
-<center>![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)</center>
+![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)
 
 ## Repositories
 
@@ -23,7 +18,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 ### Steem Engine
 
-<center>![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmcuU8q2NnZjUcj74ChEQDsUBdE4LNc8t9LpucE25TP7Sf/steem-engine_logo-horizontal-dark.png)</center>
+![steem-engine_logo-horizontal-dark.png](https://cdn.steemitimages.com/DQmcuU8q2NnZjUcj74ChEQDsUBdE4LNc8t9LpucE25TP7Sf/steem-engine_logo-horizontal-dark.png)
 
 * Project Name: Steem Engine
 * Home Page: [https://steem-engine.com](https://steem-engine.com)
@@ -35,7 +30,7 @@ All examples from this tutorial can be found as fully functional scripts on GitH
 
 This tutorial shows how to interact with the Steem blockchain, Steem database and Steem Engine using Ruby. When accessing Steem Engine using Ruby their only one APIs available to chose: **radiator**.
 
-<center>![img_train-dark.png](https://cdn.steemitimages.com/DQmQjPngbfPaKwQ9VEjZcGQPWkFsSXPbvssuPGzuasmDjzA/img_train-dark.png)</center>
+![img_train-dark.png](https://cdn.steemitimages.com/DQmQjPngbfPaKwQ9VEjZcGQPWkFsSXPbvssuPGzuasmDjzA/img_train-dark.png)
 
 In this particular chapter you learn how to access the current steem engine token balances of any account.
 
@@ -322,11 +317,11 @@ Lastly print the account value with the value of the steem engine token added.
 
 The output of the command changes from previous only printing the steem token:
 
-<center>![Screenshot at Mar 14 10-58-50.png](https://cdn.steemitimages.com/DQmU7AAEiA9XHChBabWqBzgQrmBstymxv2HDXz4i1HcTsL5/Screenshot%20at%20Mar%2014%2010-58-50.png)</center>
+![Screenshot at Mar 14 10-58-50.png](https://cdn.steemitimages.com/DQmU7AAEiA9XHChBabWqBzgQrmBstymxv2HDXz4i1HcTsL5/Screenshot%20at%20Mar%2014%2010-58-50.png)
 
 to now printing the values of the Steem Engine Token as well:
 
-<center>![Screenshot at Jul 30 15-23-14.png](https://cdn.steemitimages.com/DQmWdg5GNopbmWUHBuEeaYuGmSc4bPYxR3XFymfMWoxLQ4F/Screenshot%20at%20Jul%2030%2015-23-14.png)</center>
+![Screenshot at Jul 30 15-23-14.png](https://cdn.steemitimages.com/DQmWdg5GNopbmWUHBuEeaYuGmSc4bPYxR3XFymfMWoxLQ4F/Screenshot%20at%20Jul%2030%2015-23-14.png)
 
 # Curriculum
 
@@ -341,14 +336,3 @@ to now printing the values of the Steem Engine Token as well:
 ## Next tutorial
 
 * [Using Steem-API with Ruby Part 17](https://peakd.com/@krischik/using-steem-api-with-ruby-part-17)
-
-## Proof of Work
-
-* GitHub: [SteemRubyTutorial Issue #18](https://github.com/krischik/SteemRubyTutorial/issues/18)
-
-## Image Source
-
-* Ruby symbol: [Wikimedia](https://commons.wikimedia.org/wiki/File:Ruby_logo.svg), CC BY-SA 2.5.
-* Steemit logo [Wikimedia](https://commons.wikimedia.org/wiki/File:Steemit_New_Logo.png), CC BY-SA 4.0.
-* Steem Engine logo [Steem Engine](https://steem-engine.com)
-* Screenshots: @krischik, CC BY-NC-SA 4.0

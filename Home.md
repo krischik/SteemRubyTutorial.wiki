@@ -1,8 +1,8 @@
 # Steem Ruby Tutorial
 
-A tutorial for the steem-ruby and radiator aplication programming interfaces.
+A tutorial for the steem-ruby and radiator application programming interfaces.
 
-![Steemit_Ruby_Engine.png](https://cdn.steemitimages.com/DQmR1jWexK1B1gGwUgcVdGtwRkAZPZ5rUwBXBt6x55TMPjY/Steemit_Ruby_Engine.png)
+![Hive.png](https://files.peakd.com/file/peakd-hive/krischik/ve2qoADQ-Hive_Steem_Ruby_Engine.png)
 
 ## Chapter
 [Home](Home)
@@ -28,4 +28,6 @@ A tutorial for the steem-ruby and radiator aplication programming interfaces.
     1. [Print Steem Engine Token values](Print-Steem-Engine-Token-values)
     1. [Print Steem Engine Token balances](Print-Steem-Engine-Token-balances)
 1. [Hive](Hive)
-    1. [Steem Config](Steem-Config)
+    1. [Hive Config](Hive-Config)
+    1. [Hive Vesting](Hive-Vesting)
+    1. [Convert VESTS ⇔ HIVE](Convert-VESTS-⇔-HIVE)

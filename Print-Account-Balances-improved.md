@@ -1,6 +1,7 @@
-![Steemit_Ruby.png](https://steemitimages.com/500x270/https://ipfs.busy.org/ipfs/QmSDiHZ9ng7BfYFMkvwYtNVPrw3nvbzKBA1gEj3y9vU6qN)
+![Steemit_Ruby.png](https://images.hive.blog/500x270/http://ipfs.busy.org/ipfs/Qmb2hiQCAWohe59NoRHxZXE4X5ok29ZRmNETGHE8qZdwQR)
 
 ## Repositories
+
 ### SteemRubyTutorial
 
 All examples from this tutorial can be found as fully functional scripts on GitHub:
